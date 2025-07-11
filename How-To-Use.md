@@ -1,9 +1,9 @@
 ## Tools
-* [Select](https://github.com/IHateAttackMaps/solaris-custom-galaxy-editor/wiki/Select-Tool)
-* [Players](/Players-Tool.md)
-* [Brush](/Brush-Tool.md)
-* [Transform](/Transform-Tool.md)
-* [Randomise](/Randomise-Tool.md)
+* [Select](Select-Tool)
+* [Players](Players-Tool)
+* [Brush](Brush-Tool)
+* [Transform](Transform-Tool)
+* [Randomise](Randomise-Tool)
 * JSON
 * Ruler
 
