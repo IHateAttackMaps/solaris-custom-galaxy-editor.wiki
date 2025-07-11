@@ -1,5 +1,5 @@
 ## Tools
-* [Select](wiki/Select-Tool.md)
+* [Select](Select-Tool.md)
 * [Players](/Players-Tool.md)
 * [Brush](/Brush-Tool.md)
 * [Transform](/Transform-Tool.md)
