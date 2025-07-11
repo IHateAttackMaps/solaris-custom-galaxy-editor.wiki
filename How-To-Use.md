@@ -1,5 +1,5 @@
 ## Tools
-* [Select](Select-Tool)
+* [Select](https://github.com/IHateAttackMaps/solaris-custom-galaxy-editor/wiki/Select-Tool)
 * [Players](/Players-Tool.md)
 * [Brush](/Brush-Tool.md)
 * [Transform](/Transform-Tool.md)
