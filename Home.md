@@ -1,0 +1,1 @@
+Welcome to the solaris-custom-galaxy-editor wiki!
