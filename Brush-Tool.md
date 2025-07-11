@@ -36,3 +36,5 @@ There are three snap modes:
 * `Radius & Angle` - Snap to both radius and specific angles
 
 You can switch between snap modes by clicking the snap mode button (`Off`/`Radius`/`Radius & Angle`) or by holding the `<shift>` or `<control>` keys for `Radius` and `Radius & Angle` modes respectively.
+___
+[< Players Tool](Players-Tool) | [How To Use](How-To-Use) | [Transform Tool >](Transform-Tool)

@@ -7,7 +7,7 @@ Use the `Add Player` button to create a new player. If there are one or more tea
 You can delete any player by clicking the delete button on the appropriate row. Deleting a player will delete all of their carriers, but not their stars.
 
 ### Editing players
-Clicking a player's name or shape in the Players tool will open that player's [Player menu](/Player-Menu.md).
+Clicking a player's name or shape in the Players tool will open that player's [Player menu](Player-Menu).
 
 ## Teams
 
@@ -22,3 +22,5 @@ You can delete any team by clicking the delete button on the appropriate row. De
 Clicking the `Transfer Players` button will turn on transfer mode. In this mode, you may select any number of players by toggling the corresponding select buttons. To transfer these players into a team, click the `Transfer to this team` button (crosshairs icon) in the target team's row.
 
 You can exit transfer mode at any time by clicking the `Transfer Players` button again.
+___
+[< Select Tool](Select-Tool) | [How To Use](How-To-Use) | [Brush Tool >](Brush-Tool)

@@ -16,8 +16,8 @@ The Select tool allows for both direct and indirect manipulation of the selected
 
 When one or more stars are added to the selection, new buttons will appear in the menu. Each of these will allow you to perform specific actions with the selected stars:
 * `Delete selected` - Deletes all selected stars
-* `Randomise selected` - Opens the [Randomise tool](/Randomise-Tool.md)
-* `Transform selected` - Opens the [Transform tool](/Transform-Tool.md)
+* `Randomise selected` - Opens the [Randomise tool](Randomise-Tool)
+* `Transform selected` - Opens the [Transform tool](Transform-Tool)
 
 If there are no in-flight carriers to/from any of the selected stars, the [`Move selected`](#move-selected) button will also be available.
 
@@ -29,3 +29,5 @@ You can use the Move Selected mode to copy a selection as well by clicking the `
 To confirm the movement of the selection (or its copy), click the `Confirm` button.
 
 Clicking the `Cancel` button will return you to the regular Select mode.
+___
+[< How To Use](How-To-Use) | [Players Tool >](Players-Tool)

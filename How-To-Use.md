@@ -1,11 +1,11 @@
 ## Tools
-* [Select](/Select-Tool.md)
-* [Players](/Players-Tool.md)
-* [Brush](/Brush-Tool.md)
-* [Transform](/Transform-Tool.md)
-* [Randomise](/Randomise-Tool.md)
-* JSON
-* Ruler
+* [Select](Select-Tool)
+* [Players](Players-Tool)
+* [Brush](Brush-Tool.md)
+* [Transform](Transform-Tool)
+* [Randomise](Randomise-Tool)
+* [JSON](JSON-Tool)
+* [Ruler](Ruler-Tool)
 
 ## Keyboard Shortcuts
 Global:
