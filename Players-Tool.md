@@ -7,7 +7,7 @@ Use the `Add Player` button to create a new player. If there are one or more tea
 You can delete any player by clicking the delete button on the appropriate row. Deleting a player will delete all of their carriers, but not their stars.
 
 ### Editing players
-Clicking a player's name or shape in the Players tool will open that player's [Player menu](Player-Menu).
+Clicking a player's name or shape in the Players tool will open that player's Player menu.
 
 ## Teams
 

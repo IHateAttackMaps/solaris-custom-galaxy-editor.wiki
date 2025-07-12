@@ -32,3 +32,6 @@ Ruler tool:
 
 Star or carrier menu:
 * `<delete>` - Delete object
+
+## Other information
+See [here](Other-Information).
