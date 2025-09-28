@@ -5,6 +5,7 @@
 * [Transform](Transform-Tool)
 * [Randomise](Randomise-Tool)
 * [JSON](JSON-Tool)
+* [Generate](Generate-Tool)
 * [Ruler](Ruler-Tool)
 
 ## Keyboard Shortcuts
@@ -16,6 +17,7 @@ Global:
 * `t` - Open Transform tool
 * `r` - Open Randomise tool
 * `j` - Open JSON tool
+* `g` - Open Generate tool
 * `v` - Open Ruler tool
 * `x` - Open Settings
 

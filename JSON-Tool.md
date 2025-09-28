@@ -262,4 +262,4 @@ Structure:
 ### Generating JSON
 To generate the galaxy JSON string, click the `Generate JSON` button.
 ___
-[< Randomise Tool](Randomise-Tool) | [How To Use](How-To-Use) | [Ruler Tool >](Ruler-Tool)
+[< Randomise Tool](Randomise-Tool) | [How To Use](How-To-Use) | [Generate Tool >](Generate-Tool)
