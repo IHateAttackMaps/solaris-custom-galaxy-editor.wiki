@@ -8,6 +8,18 @@ You can remove stars from the selection via the same methods described above, bu
 
 You can remove all stars from the selection using the `Clear` button.
 
+### Filtering the selection
+The `Filter` button allows you to filter the selection. Clicking this button opens the Filter Selection submenu, which allows you to select all stars that match a certain set of conditions. Use the `Add Condition` button to add a new condition, then select the property you wish to check and its target value. Multiple conditions can be chained together using an operator:
+* `AND` - True if both conditions are true
+* `OR` - True if at least one condition is true
+* `XOR` - True only if exactly one condition is true
+
+Any condition can also be inverted by clicking the `Invert condition` button. Inverted conditions return the opposite value (*true* if they are false, *false* if they are true).
+
+You can delete conditions by clicking the `Delete condition` button.
+
+You can choose to filter from all stars or only selected stars using `Filter from:` (`All Stars`/`Selected Stars`).
+
 ### Moving and zooming the screen
 Due to the way the Select tool functions, you can only move and/or zoom the screen while the state is set to `Paused`. You can change the state by clicking the state button (`Adding`/`Removing`/`Paused`). Alternatively, the keyboard shortcut `.` will toggle the pause state when pressed.
 
