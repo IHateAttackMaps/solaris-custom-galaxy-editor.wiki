@@ -16,6 +16,9 @@ The generator determines the overall structure and shape of the generated galaxy
 * `Starting Stars` - The number of stars each player starts with. Some generators require this setting even if `Generate Players` is disabled.
 * `Initial Hyperspace Range` - The initial hyperspace range of the generated players. Some generators require this setting even if `Generate Players` is disabled.
 
+### Advanced mode
+Toggling the tool mode to `Advanced` will allow for the modification of certain parameters used by the selected generator. While this allows for greater customisation, modifying these values may break the editor by causing unhandled errors or infinite loops.
+
 ### Additional information
 When a new galaxy is generated using the Generate tool, the existing galaxy is overwritten. Players and teams are overwritten if and only if `Generate Players` is enabled.
 
